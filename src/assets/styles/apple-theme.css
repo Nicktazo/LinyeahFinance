@@ -1,0 +1,242 @@
+/* 苹果风格主题色 */
+:root {
+  --apple-blue: #0071e3;
+  --apple-blue-hover: #0077ed;
+  --apple-blue-active: #006edb;
+  --apple-dark-blue: #1e3a5f;
+  --apple-light-blue: #e8f2ff;
+  --apple-gray: #86868b;
+  --apple-light-gray: #f5f5f7;
+}
+
+/* Element Plus 主按钮样式覆盖 */
+.el-button--primary {
+  background: linear-gradient(180deg, #0071e3 0%, #0066d6 100%);
+  border-color: #0071e3;
+  color: #fff;
+  font-weight: 400;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.el-button--primary:hover {
+  background: linear-gradient(180deg, #0077ed 0%, #0071e3 100%);
+  border-color: #0077ed;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 113, 227, 0.3);
+}
+
+.el-button--primary:active {
+  background: linear-gradient(180deg, #006edb 0%, #0066d6 100%);
+  border-color: #006edb;
+  transform: translateY(0);
+}
+
+/* 成功按钮 */
+.el-button--success {
+  background: linear-gradient(180deg, #34c759 0%, #30b350 100%);
+  border-color: #34c759;
+}
+
+.el-button--success:hover {
+  background: linear-gradient(180deg, #3ed760 0%, #34c759 100%);
+  border-color: #3ed760;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(52, 199, 89, 0.3);
+}
+
+/* 警告按钮 */
+.el-button--warning {
+  background: linear-gradient(180deg, #ff9500 0%, #f08800 100%);
+  border-color: #ff9500;
+}
+
+.el-button--warning:hover {
+  background: linear-gradient(180deg, #ffa21a 0%, #ff9500 100%);
+  border-color: #ffa21a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 149, 0, 0.3);
+}
+
+/* 危险按钮 */
+.el-button--danger {
+  background: linear-gradient(180deg, #ff3b30 0%, #e8352b 100%);
+  border-color: #ff3b30;
+}
+
+.el-button--danger:hover {
+  background: linear-gradient(180deg, #ff4d43 0%, #ff3b30 100%);
+  border-color: #ff4d43;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.3);
+}
+
+/* 默认按钮 */
+.el-button--default {
+  background: #fff;
+  border-color: #d2d2d7;
+  color: #1d1d1f;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.el-button--default:hover {
+  background: #f5f5f7;
+  border-color: #c7c7cc;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 链接按钮 */
+.el-button--text {
+  color: #0071e3;
+}
+
+.el-button--text:hover {
+  color: #0077ed;
+}
+
+/* 输入框样式 */
+.el-input__inner {
+  border-color: #d2d2d7;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.el-input__inner:hover {
+  border-color: #86868b;
+}
+
+.el-input__inner:focus {
+  border-color: #0071e3;
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.1);
+}
+
+/* 选择框样式 */
+.el-select .el-input__inner {
+  border-radius: 8px;
+}
+
+.el-select-dropdown {
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.el-select-dropdown__item.selected {
+  color: #0071e3;
+  background-color: #e8f2ff;
+}
+
+.el-select-dropdown__item:hover {
+  background-color: #f5f5f7;
+}
+
+/* 开关样式 */
+.el-switch.is-checked .el-switch__core {
+  background-color: #34c759;
+  border-color: #34c759;
+}
+
+/* 表格样式 */
+.el-table {
+  font-size: 14px;
+}
+
+.el-table th {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  font-weight: 500;
+}
+
+.el-table tr:hover td {
+  background-color: #f5f5f7;
+}
+
+/* 分页器样式 */
+.el-pagination.is-background .el-pager li.active {
+  background-color: #0071e3;
+  color: #fff;
+}
+
+.el-pagination.is-background .el-pager li:hover {
+  color: #0071e3;
+}
+
+/* 消息提示样式 */
+.el-message--success {
+  background-color: #f0f9ff;
+  border-color: #34c759;
+  color: #34c759;
+}
+
+.el-message--error {
+  background-color: #fff5f5;
+  border-color: #ff3b30;
+  color: #ff3b30;
+}
+
+.el-message--warning {
+  background-color: #fffbf0;
+  border-color: #ff9500;
+  color: #ff9500;
+}
+
+.el-message--info {
+  background-color: #f0f9ff;
+  border-color: #0071e3;
+  color: #0071e3;
+}
+
+/* 标签样式 */
+.el-tag--success {
+  background-color: #e8f8ec;
+  border-color: #34c759;
+  color: #34c759;
+}
+
+.el-tag--danger {
+  background-color: #ffe8e6;
+  border-color: #ff3b30;
+  color: #ff3b30;
+}
+
+.el-tag--warning {
+  background-color: #fff4e6;
+  border-color: #ff9500;
+  color: #ff9500;
+}
+
+.el-tag--info {
+  background-color: #e8f2ff;
+  border-color: #0071e3;
+  color: #0071e3;
+}
+
+/* 卡片样式 */
+.el-card {
+  border-radius: 12px;
+  border: 1px solid #d2d2d7;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.el-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s;
+}
+
+/* 对话框样式 */
+.el-dialog {
+  border-radius: 12px;
+}
+
+.el-dialog__header {
+  background: linear-gradient(180deg, #fafafa 0%, #f5f5f7 100%);
+  border-radius: 12px 12px 0 0;
+}
+
+.el-dialog__body {
+  background: #f5f5f7;
+}
+
+.el-dialog__footer {
+  background: #fafafa;
+  border-radius: 0 0 12px 12px;
+}
